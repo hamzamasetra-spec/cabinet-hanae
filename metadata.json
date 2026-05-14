@@ -1,0 +1,7 @@
+{
+  "name": "Cabinet Psycho-Essence - Hanae Tiar",
+  "description": "Site professionnel du Cabinet de Psychologie Psycho-Essence à Tanger, dirigé par Hanae Tiar. Services de neuropsychologie, psychothérapie et accompagnement pour enfants, adolescents et adultes.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

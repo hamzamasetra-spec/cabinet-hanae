@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-primary: #0A1F6B;
+  --color-brand-light: #F0F4FF;
+  --color-brand-dark: #162899;
+  --color-brand-gray: #FFFFFF;
+  
+  --font-inter: 'Inter', sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-inter);
+    scroll-behavior: smooth;
+  }
+}
+
+body {
+  @apply bg-brand-gray text-[#0A1F6B];
+}
+
+.service-card-image-wrapper {
+  position: relative;
+  overflow: hidden;
+}
+
+.service-card-image-wrapper::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(10,31,107,0.2) 0%, transparent 50%);
+  pointer-events: none;
+}
